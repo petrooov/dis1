@@ -1,0 +1,5 @@
+string label
+int32[] values
+---
+string message
+int32 sum

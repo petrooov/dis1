@@ -1,0 +1,7 @@
+{
+  "package_name": "homework1_package",
+  "non_idl_tuples": [
+    "/home/petr/dis_tutorial1/src/homework1_package:msg/CustomMessage.msg",
+    "/home/petr/dis_tutorial1/src/homework1_package:srv/SumInts.srv"
+  ]
+}

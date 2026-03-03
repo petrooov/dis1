@@ -1,0 +1,12 @@
+{
+  "package_name": "homework1_package",
+  "output_dir": "/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package/rosidl_generator_type_description/homework1_package",
+  "idl_tuples": [
+    "/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package/rosidl_adapter/homework1_package:msg/CustomMessage.idl",
+    "/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package/rosidl_adapter/homework1_package:srv/SumInts.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from homework1_package/srv/SumInts.srv
+// generated code does not contain a copyright notice
+
+
+module homework1_package {
+  module srv {
+    struct SumInts_Request {
+      string label;
+
+      sequence<int32> values;
+    };
+    struct SumInts_Response {
+      string message;
+
+      int32 sum;
+    };
+  };
+};

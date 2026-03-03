@@ -1,0 +1,282 @@
+[0.012s] Invoking command in '/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/petr/dis_tutorial1/src/homework1_package -DCMAKE_INSTALL_PREFIX=/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package
+[0.317s] -- The C compiler identification is GNU 13.3.0
+[0.435s] -- The CXX compiler identification is GNU 13.3.0
+[0.453s] -- Detecting C compiler ABI info
+[0.521s] -- Detecting C compiler ABI info - done
+[0.528s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.529s] -- Detecting C compile features
+[0.530s] -- Detecting C compile features - done
+[0.538s] -- Detecting CXX compiler ABI info
+[0.629s] -- Detecting CXX compiler ABI info - done
+[0.638s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.638s] -- Detecting CXX compile features
+[0.638s] -- Detecting CXX compile features - done
+[0.657s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.760s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.858s] -- Found rclpy: 7.1.9 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.860s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.867s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.935s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.981s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.435s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.717s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.082s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.085s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.173s] -- Found PythonExtra: /usr/bin/python3  
+[2.464s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.497s] -- Configuring done (2.4s)
+[2.528s] -- Generating done (0.0s)
+[2.537s] -- Build files have been written to: /home/petr/dis_tutorial1/src/homework1_package/build/homework1_package
+[2.545s] Invoked command in '/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/petr/dis_tutorial1/src/homework1_package -DCMAKE_INSTALL_PREFIX=/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package
+[2.547s] Invoking command in '/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/petr/dis_tutorial1/src/homework1_package/build/homework1_package -- -j4 -l4
+[2.578s] [  2%] Generating type hashes for ROS interfaces
+[2.582s] [  2%] Built target ament_cmake_python_copy_homework1_package
+[2.705s] running egg_info
+[2.706s] creating homework1_package.egg-info
+[2.718s] writing homework1_package.egg-info/PKG-INFO
+[2.718s] writing dependency_links to homework1_package.egg-info/dependency_links.txt
+[2.718s] writing top-level names to homework1_package.egg-info/top_level.txt
+[2.719s] writing manifest file 'homework1_package.egg-info/SOURCES.txt'
+[2.727s] [  2%] Built target homework1_package__rosidl_generator_type_description
+[2.733s] [  4%] Generating C code for ROS interfaces
+[2.740s] [  6%] Generating C++ code for ROS interfaces
+[2.749s] reading manifest file 'homework1_package.egg-info/SOURCES.txt'
+[2.752s] writing manifest file 'homework1_package.egg-info/SOURCES.txt'
+[2.771s] [  6%] Built target ament_cmake_python_build_homework1_package_egg
+[2.950s] [  6%] Built target homework1_package__cpp
+[2.979s] [ 15%] Building C object CMakeFiles/homework1_package__rosidl_generator_c.dir/rosidl_generator_c/homework1_package/srv/detail/sum_ints__description.c.o
+[2.979s] [ 15%] Building C object CMakeFiles/homework1_package__rosidl_generator_c.dir/rosidl_generator_c/homework1_package/msg/detail/custom_message__functions.c.o
+[2.979s] [ 15%] Building C object CMakeFiles/homework1_package__rosidl_generator_c.dir/rosidl_generator_c/homework1_package/msg/detail/custom_message__type_support.c.o
+[2.979s] [ 15%] Building C object CMakeFiles/homework1_package__rosidl_generator_c.dir/rosidl_generator_c/homework1_package/msg/detail/custom_message__description.c.o
+[3.020s] [ 18%] Building C object CMakeFiles/homework1_package__rosidl_generator_c.dir/rosidl_generator_c/homework1_package/srv/detail/sum_ints__functions.c.o
+[3.025s] [ 20%] Building C object CMakeFiles/homework1_package__rosidl_generator_c.dir/rosidl_generator_c/homework1_package/srv/detail/sum_ints__type_support.c.o
+[3.073s] [ 22%] Linking C shared library libhomework1_package__rosidl_generator_c.so
+[3.097s] [ 22%] Built target homework1_package__rosidl_generator_c
+[3.103s] [ 31%] Generating C++ type support dispatch for ROS interfaces
+[3.103s] [ 31%] Generating C type support dispatch for ROS interfaces
+[3.103s] [ 31%] Generating C introspection for ROS interfaces
+[3.103s] [ 31%] Generating C type support for eProsima Fast-RTPS
+[3.294s] [ 34%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_c.dir/rosidl_typesupport_c/homework1_package/msg/custom_message__type_support.cpp.o
+[3.389s] [ 36%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/homework1_package/msg/custom_message__type_support.cpp.o
+[3.394s] [ 38%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_c.dir/rosidl_typesupport_c/homework1_package/srv/sum_ints__type_support.cpp.o
+[3.402s] [ 40%] Building C object CMakeFiles/homework1_package__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/homework1_package/msg/detail/custom_message__type_support.c.o
+[3.425s] [ 43%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/homework1_package/msg/detail/custom_message__type_support_c.cpp.o
+[3.470s] [ 47%] Linking CXX shared library libhomework1_package__rosidl_typesupport_c.so
+[3.470s] [ 47%] Building C object CMakeFiles/homework1_package__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/homework1_package/srv/detail/sum_ints__type_support.c.o
+[3.519s] [ 47%] Built target homework1_package__rosidl_typesupport_c
+[3.523s] [ 50%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/homework1_package/srv/sum_ints__type_support.cpp.o
+[3.523s] [ 52%] Linking C shared library libhomework1_package__rosidl_typesupport_introspection_c.so
+[3.549s] [ 52%] Built target homework1_package__rosidl_typesupport_introspection_c
+[3.555s] [ 54%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/homework1_package/srv/detail/sum_ints__type_support_c.cpp.o
+[4.338s] [ 56%] Generating C++ type support for eProsima Fast-RTPS
+[4.412s] [ 59%] Linking CXX shared library libhomework1_package__rosidl_typesupport_cpp.so
+[4.438s] [ 61%] Generating C++ introspection for ROS interfaces
+[4.478s] [ 63%] Linking CXX shared library libhomework1_package__rosidl_typesupport_fastrtps_c.so
+[4.487s] [ 63%] Built target homework1_package__rosidl_typesupport_cpp
+[4.546s] [ 63%] Built target homework1_package__rosidl_typesupport_fastrtps_c
+[4.622s] [ 65%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/homework1_package/srv/detail/dds_fastrtps/sum_ints__type_support.cpp.o
+[4.623s] [ 68%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/homework1_package/msg/detail/dds_fastrtps/custom_message__type_support.cpp.o
+[4.647s] [ 70%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/homework1_package/msg/detail/custom_message__type_support.cpp.o
+[4.648s] [ 72%] Building CXX object CMakeFiles/homework1_package__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/homework1_package/srv/detail/sum_ints__type_support.cpp.o
+[5.055s] [ 75%] Linking CXX shared library libhomework1_package__rosidl_typesupport_introspection_cpp.so
+[5.105s] [ 75%] Built target homework1_package__rosidl_typesupport_introspection_cpp
+[5.146s] [ 77%] Linking CXX shared library libhomework1_package__rosidl_typesupport_fastrtps_cpp.so
+[5.194s] [ 77%] Built target homework1_package__rosidl_typesupport_fastrtps_cpp
+[5.207s] [ 77%] Built target homework1_package
+[5.221s] [ 79%] Generating Python code for ROS interfaces
+[5.543s] [ 79%] Built target homework1_package__py
+[5.556s] [ 84%] Building C object CMakeFiles/homework1_package__rosidl_generator_py.dir/rosidl_generator_py/homework1_package/msg/_custom_message_s.c.o
+[5.556s] [ 84%] Building C object CMakeFiles/homework1_package__rosidl_generator_py.dir/rosidl_generator_py/homework1_package/srv/_sum_ints_s.c.o
+[5.717s] [ 86%] Linking C shared library libhomework1_package__rosidl_generator_py.so
+[5.754s] [ 86%] Built target homework1_package__rosidl_generator_py
+[5.767s] [ 90%] Building C object CMakeFiles/homework1_package_s__rosidl_typesupport_c.dir/rosidl_generator_py/homework1_package/_homework1_package_s.ep.rosidl_typesupport_c.c.o
+[5.767s] [ 90%] Building C object CMakeFiles/homework1_package_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/homework1_package/_homework1_package_s.ep.rosidl_typesupport_introspection_c.c.o
+[5.768s] [ 93%] Building C object CMakeFiles/homework1_package_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/homework1_package/_homework1_package_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[5.853s] [ 97%] Linking C shared module rosidl_generator_py/homework1_package/homework1_package_s__rosidl_typesupport_fastrtps_c.so
+[5.853s] [ 97%] Linking C shared module rosidl_generator_py/homework1_package/homework1_package_s__rosidl_typesupport_c.so
+[5.854s] [100%] Linking C shared module rosidl_generator_py/homework1_package/homework1_package_s__rosidl_typesupport_introspection_c.so
+[5.873s] [100%] Built target homework1_package_s__rosidl_typesupport_fastrtps_c
+[5.874s] [100%] Built target homework1_package_s__rosidl_typesupport_introspection_c
+[5.874s] [100%] Built target homework1_package_s__rosidl_typesupport_c
+[5.884s] Invoked command in '/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/petr/dis_tutorial1/src/homework1_package/build/homework1_package -- -j4 -l4
+[5.894s] Invoking command in '/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/petr/dis_tutorial1/src/homework1_package/build/homework1_package
+[5.900s] -- Install configuration: ""
+[5.900s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/ament_index/resource_index/rosidl_interfaces/homework1_package
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/msg/CustomMessage.json
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/srv/SumInts.json
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__type_support.h
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__description.c
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__functions.h
+[5.901s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__struct.h
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__type_support.c
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__functions.c
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/sum_ints.h
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/rosidl_generator_c__visibility_control.h
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/custom_message.h
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__functions.c
+[5.902s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__type_support.c
+[5.903s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__functions.h
+[5.903s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__description.c
+[5.903s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__type_support.h
+[5.903s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__struct.h
+[5.903s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/environment/library_path.sh
+[5.903s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/environment/library_path.dsv
+[5.903s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_generator_c.so
+[5.903s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_generator_c.so" to ""
+[5.903s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package
+[5.903s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv
+[5.903s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail
+[5.904s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__rosidl_typesupport_fastrtps_c.h
+[5.904s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg
+[5.904s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[5.904s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail
+[5.904s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__rosidl_typesupport_fastrtps_c.h
+[5.904s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_fastrtps_c.so
+[5.904s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_fastrtps_c.so" to ""
+[5.904s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package
+[5.904s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv
+[5.904s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail
+[5.905s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__type_support.c
+[5.905s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__rosidl_typesupport_introspection_c.h
+[5.905s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg
+[5.905s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[5.905s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail
+[5.905s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__type_support.c
+[5.905s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__rosidl_typesupport_introspection_c.h
+[5.905s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_introspection_c.so
+[5.905s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_introspection_c.so" to ""
+[5.905s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_c.so
+[5.906s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_c.so" to ""
+[5.906s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package
+[5.906s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv
+[5.906s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/sum_ints.hpp
+[5.906s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail
+[5.906s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__builder.hpp
+[5.906s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__traits.hpp
+[5.906s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__struct.hpp
+[5.906s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__type_support.hpp
+[5.906s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg
+[5.906s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/custom_message.hpp
+[5.906s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/rosidl_generator_cpp__visibility_control.hpp
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__builder.hpp
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__type_support.hpp
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__traits.hpp
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__struct.hpp
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/dds_fastrtps
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__rosidl_typesupport_fastrtps_cpp.hpp
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/dds_fastrtps
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__rosidl_typesupport_fastrtps_cpp.hpp
+[5.907s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_fastrtps_cpp.so
+[5.907s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_fastrtps_cpp.so" to ""
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv
+[5.907s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail
+[5.908s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__type_support.cpp
+[5.908s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/srv/detail/sum_ints__rosidl_typesupport_introspection_cpp.hpp
+[5.908s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg
+[5.908s] -- Up-to-date: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail
+[5.908s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__rosidl_typesupport_introspection_cpp.hpp
+[5.908s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/include/homework1_package/homework1_package/msg/detail/custom_message__type_support.cpp
+[5.908s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_introspection_cpp.so
+[5.908s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_introspection_cpp.so" to ""
+[5.908s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_cpp.so
+[5.909s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_typesupport_cpp.so" to ""
+[5.909s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/environment/pythonpath.sh
+[5.909s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/environment/pythonpath.dsv
+[5.909s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package-0.0.0-py3.12.egg-info
+[5.909s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package-0.0.0-py3.12.egg-info/top_level.txt
+[5.910s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package-0.0.0-py3.12.egg-info/SOURCES.txt
+[5.910s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package-0.0.0-py3.12.egg-info/PKG-INFO
+[5.910s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package-0.0.0-py3.12.egg-info/dependency_links.txt
+[5.910s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package
+[5.910s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_fastrtps_c.so
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/srv
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/srv/_sum_ints.py
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/srv/__init__.py
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/srv/_sum_ints_s.c
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/msg
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/msg/_custom_message.py
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/msg/_custom_message_s.c
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/msg/__init__.py
+[5.911s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/_homework1_package_s.ep.rosidl_typesupport_introspection_c.c
+[5.912s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/__init__.py
+[5.912s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/_homework1_package_s.ep.rosidl_typesupport_c.c
+[5.912s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/_homework1_package_s.ep.rosidl_typesupport_fastrtps_c.c
+[5.912s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_c.so
+[5.912s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_introspection_c.so
+[5.942s] Listing '/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package'...
+[5.942s] Compiling '/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/__init__.py'...
+[5.943s] Listing '/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/msg'...
+[5.943s] Compiling '/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/msg/__init__.py'...
+[5.943s] Compiling '/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/msg/_custom_message.py'...
+[5.943s] Listing '/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/srv'...
+[5.943s] Compiling '/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/srv/__init__.py'...
+[5.943s] Compiling '/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/srv/_sum_ints.py'...
+[5.946s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_fastrtps_c.so
+[5.947s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_fastrtps_c.so" to ""
+[5.947s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_introspection_c.so
+[5.947s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_introspection_c.so" to ""
+[5.947s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_c.so
+[5.947s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/python3.12/site-packages/homework1_package/homework1_package_s__rosidl_typesupport_c.so" to ""
+[5.947s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_generator_py.so
+[5.948s] -- Set non-toolchain portion of runtime path of "/home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/libhomework1_package__rosidl_generator_py.so" to ""
+[5.948s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/msg/CustomMessage.idl
+[5.948s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/srv/SumInts.idl
+[5.948s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/msg/CustomMessage.msg
+[5.948s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/srv/SumInts.srv
+[5.948s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/homework1_package/py_custom_publisher.py
+[5.949s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/homework1_package/py_custom_subscriber.py
+[5.949s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/homework1_package/py_sum_server.py
+[5.949s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/lib/homework1_package/py_sum_client.py
+[5.949s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/ament_index/resource_index/package_run_dependencies/homework1_package
+[5.950s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/ament_index/resource_index/parent_prefix_path/homework1_package
+[5.950s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/environment/ament_prefix_path.sh
+[5.950s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/environment/ament_prefix_path.dsv
+[5.950s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/environment/path.sh
+[5.950s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/environment/path.dsv
+[5.950s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/local_setup.bash
+[5.950s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/local_setup.sh
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/local_setup.zsh
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/local_setup.dsv
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/package.dsv
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/ament_index/resource_index/packages/homework1_package
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_generator_cExport.cmake
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_generator_cExport-noconfig.cmake
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_typesupport_fastrtps_cExport.cmake
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_package__rosidl_typesupport_introspection_cExport.cmake
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_package__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.951s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_package__rosidl_typesupport_cExport.cmake
+[5.952s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_package__rosidl_typesupport_cExport-noconfig.cmake
+[5.952s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_generator_cppExport.cmake
+[5.952s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.952s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.952s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_package__rosidl_typesupport_introspection_cppExport.cmake
+[5.952s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_package__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.952s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_package__rosidl_typesupport_cppExport.cmake
+[5.952s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_package__rosidl_typesupport_cppExport-noconfig.cmake
+[5.953s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_generator_pyExport.cmake
+[5.953s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/export_homework1_package__rosidl_generator_pyExport-noconfig.cmake
+[5.953s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/rosidl_cmake-extras.cmake
+[5.954s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.954s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.954s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/ament_cmake_export_libraries-extras.cmake
+[5.954s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/ament_cmake_export_targets-extras.cmake
+[5.954s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.954s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.955s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_packageConfig.cmake
+[5.955s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/cmake/homework1_packageConfig-version.cmake
+[5.955s] -- Installing: /home/petr/dis_tutorial1/src/homework1_package/install/homework1_package/share/homework1_package/package.xml
+[5.957s] Invoked command in '/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/petr/dis_tutorial1/src/homework1_package/build/homework1_package

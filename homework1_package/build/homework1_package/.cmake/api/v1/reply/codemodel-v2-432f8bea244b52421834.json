@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-2ad8f2e68b45fa7b98f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "homework1_package__py",
+					"jsonFile" : "directory-homework1_package__py-75a0b37abb0be1c2c3f7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "build/homework1_package/homework1_package__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "homework1_package",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_homework1_package_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_homework1_package_egg-0629d78188e1646722a2.json",
+					"name" : "ament_cmake_python_build_homework1_package_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_homework1_package::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_homework1_package-2a8939b9ff2ca8e07976.json",
+					"name" : "ament_cmake_python_copy_homework1_package",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package-43636e52cb822003bae9.json",
+					"name" : "homework1_package",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__cpp-f826f5b177650cc1d05f.json",
+					"name" : "homework1_package__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "homework1_package__py::@009c05fb0d168d668242",
+					"jsonFile" : "target-homework1_package__py-7d5b422b8caad17e6959.json",
+					"name" : "homework1_package__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_generator_c-7c634b91e6f51a2d9185.json",
+					"name" : "homework1_package__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_generator_py-9873775f8b513c10a2d7.json",
+					"name" : "homework1_package__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_generator_type_description-6b0f45b8acfb59c69163.json",
+					"name" : "homework1_package__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_typesupport_c-27625730e36445248276.json",
+					"name" : "homework1_package__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_typesupport_cpp-a7af413f790bd1f9c3e7.json",
+					"name" : "homework1_package__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_typesupport_fastrtps_c-d68552756a80290e8679.json",
+					"name" : "homework1_package__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_typesupport_fastrtps_cpp-f173397c8cb4ac2f67f5.json",
+					"name" : "homework1_package__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_typesupport_introspection_c-853dc981a9877dac7882.json",
+					"name" : "homework1_package__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package__rosidl_typesupport_introspection_cpp-4c0d1bac65b95240ed54.json",
+					"name" : "homework1_package__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package_s__rosidl_typesupport_c-0409e3f16c103a25e557.json",
+					"name" : "homework1_package_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package_s__rosidl_typesupport_fastrtps_c-3586ad9b6bced1a46ff4.json",
+					"name" : "homework1_package_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package_s__rosidl_typesupport_introspection_c-3f4072ddc60aec0eadb9.json",
+					"name" : "homework1_package_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "homework1_package_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-homework1_package_uninstall-b88aaf724e16235e02ed.json",
+					"name" : "homework1_package_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-1309c203b0fbb193bbb3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/petr/dis_tutorial1/src/homework1_package/build/homework1_package",
+		"source" : "/home/petr/dis_tutorial1/src/homework1_package"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

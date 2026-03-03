@@ -1,0 +1,17 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/homework1_package__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/homework1_package/msg/detail/custom_message__type_support.c.o"
+  "CMakeFiles/homework1_package__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/homework1_package/msg/detail/custom_message__type_support.c.o.d"
+  "CMakeFiles/homework1_package__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/homework1_package/srv/detail/sum_ints__type_support.c.o"
+  "CMakeFiles/homework1_package__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/homework1_package/srv/detail/sum_ints__type_support.c.o.d"
+  "libhomework1_package__rosidl_typesupport_introspection_c.pdb"
+  "libhomework1_package__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/homework1_package/msg/detail/custom_message__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/homework1_package/msg/detail/custom_message__type_support.c"
+  "rosidl_typesupport_introspection_c/homework1_package/srv/detail/sum_ints__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/homework1_package/srv/detail/sum_ints__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/homework1_package__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
